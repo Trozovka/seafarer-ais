@@ -1,0 +1,14 @@
+[package]
+name = "seafarer-ais"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "AIS (AIVDM/AIVDO) decoder with a one-ship filter: positions, ship particulars, destination and ETA. No dependencies."
+license = "MIT OR Apache-2.0"
+authors = ["John Winsome Munar"]
+repository = "https://github.com/Trozovka/seafarer-ais"
+readme = "README.md"
+keywords = ["ais", "nmea", "maritime", "aivdm", "ship"]
+categories = ["parser-implementations", "science::geo"]
+
+[dependencies]
