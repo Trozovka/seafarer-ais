@@ -2,7 +2,7 @@
 
 AIS decoder with a one-ship filter. It reads the sentences an AIS receiver puts out and turns them into positions, ship particulars, destination and ETA. Written in Rust, no dependencies.
 
-By John Winsome Munar, Master Mariner. Free and open source (MIT or Apache 2.0, your choice).
+By John Winsome Munar, Master Mariner ([captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka)). Free and open source (MIT or Apache 2.0, your choice).
 
 ---
 
